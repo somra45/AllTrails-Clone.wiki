@@ -18,3 +18,22 @@
 | Elevation Gain | integer   | not null, indexed         |
 | Description    | string    | not null                  |
 | Difficulty     | string    | not null, indexed         |
+
+## Likes Table 
+
+| Column Name | Data Type | Details           |
+|-------------|-----------|-------------------|
+| likes       | boolean   | true or false     |
+| trailId     | integer   | not null, indexed |
+| userId      | integer   | not null, indexed |
+
+## Reviews Table
+
+| Column Name | Data Type | Details           |
+|-------------|-----------|-------------------|
+| reviews     | string    | not null          |
+| trailId     | integer   | not null, indexed |
+| authorId    | integer   | not null, indexed |
+| comments    | string    | not null          |
+
+## Comments Table
