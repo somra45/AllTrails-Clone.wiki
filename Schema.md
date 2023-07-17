@@ -37,3 +37,11 @@
 | comments    | string    | not null          |
 
 ## Comments Table
+
+| Column Name | Data Type | Details           |
+|-------------|-----------|-------------------|
+| comments    | string    | not null          |
+| trailId     | integer   | not null, indexed |
+| authorId    | integer   | not null, indexed |
+| postId      | integer   | not null, indexed |
+| likerId     | integer   |                   |
