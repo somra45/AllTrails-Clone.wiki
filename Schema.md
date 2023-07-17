@@ -35,7 +35,6 @@
 | trail_id    | integer   | not null, indexed |
 | author_id   | integer   | not null, indexed |
 | comment     | string    | not null          |
-| liker_id    | integer   |                   |
 
 ## Comments Table
 
@@ -45,4 +44,3 @@
 | trail_id    | integer   | not null, indexed |
 | author_id   | integer   | not null, indexed |
 | post_id     | integer   | not null, indexed |
-| liker_id    | integer   |                   |
