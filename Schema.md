@@ -24,24 +24,25 @@
 | Column Name | Data Type | Details           |
 |-------------|-----------|-------------------|
 | likes       | boolean   | true or false     |
-| trailId     | integer   | not null, indexed |
-| userId      | integer   | not null, indexed |
+| trail_id    | integer   | not null, indexed |
+| user_id     | integer   | not null, indexed |
 
 ## Reviews Table
 
 | Column Name | Data Type | Details           |
 |-------------|-----------|-------------------|
-| reviews     | string    | not null          |
-| trailId     | integer   | not null, indexed |
-| authorId    | integer   | not null, indexed |
-| comments    | string    | not null          |
+| body        | string    | not null          |
+| trail_id    | integer   | not null, indexed |
+| author_id   | integer   | not null, indexed |
+| comment     | string    | not null          |
+| liker_id    | integer   |                   |
 
 ## Comments Table
 
 | Column Name | Data Type | Details           |
 |-------------|-----------|-------------------|
-| comments    | string    | not null          |
-| trailId     | integer   | not null, indexed |
-| authorId    | integer   | not null, indexed |
-| postId      | integer   | not null, indexed |
-| likerId     | integer   |                   |
+| body        | string    | not null          |
+| trail_id    | integer   | not null, indexed |
+| author_id   | integer   | not null, indexed |
+| post_id     | integer   | not null, indexed |
+| liker_id    | integer   |                   |
