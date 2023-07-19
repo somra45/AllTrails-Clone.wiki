@@ -24,5 +24,10 @@
 * `'PATCH' /api/reviews/:reviewId` - handle edit member profile form submission
 * `'DELETE' /api/reviews/:reviewId` - deletes the review
 
+# `Favorites`
+* `'GET' /api/favorites` - gets the trails a member has added to favorites
+* `'POST' /api/favorites` - adds the trail to favorites for a member
+* `'DELETE' /api/favorites` - deletes the trails from favorites for a member
+
 
 
