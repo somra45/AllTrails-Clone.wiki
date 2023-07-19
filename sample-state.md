@@ -1,10 +1,11 @@
 ```javascript...
 
 entities {
-    users: {
+    members: {
         1: {
             id: 1,
-            username: 'foo',
+            name: 'foo',
+            email: hi@hi.com,
             session_token: session_token,
         }
     },
@@ -30,28 +31,20 @@ entities {
             difficulty: 'easy-hard' 
         }
     },
-    trail_likes: {
+    trail_favorites: {
         1: {
-            user_id: 1, 
+            member_id: 1, 
             trail_id: 2, 
-            liked: true
+            favorited: true
         }
         2: {
-            user_id: 1, 
+            member_id: 1, 
             trail_id: 1, 
-            liked: true
+            favorited: true
         }
     }
     Reviews: {
         1: {
-            comments: {
-                1: {
-                    body: 'I agree, the view here is great',
-                    trail_id: 1,
-                    author_id: 2,
-                    review_id: 1
-                }
-            },
             body: 'The views are really scenic'
             trail_id: 1,
             author_id: 2
