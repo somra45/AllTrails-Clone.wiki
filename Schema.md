@@ -1,9 +1,10 @@
-## Users Table
+## Members Table
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
+| name            | string    | not null, indexed, unique |
+| email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 
@@ -19,13 +20,13 @@
 | Description    | string    | not null                  |
 | Difficulty     | string    | not null, indexed         |
 
-## Likes Table 
+## Favorites Table 
 
 | Column Name | Data Type | Details           |
 |-------------|-----------|-------------------|
-| likes       | boolean   | true or false     |
+| favorites   | boolean   | true or false     |
 | trail_id    | integer   | not null, indexed |
-| user_id     | integer   | not null, indexed |
+| member_id     | integer   | not null, indexed |
 
 ## Reviews Table
 
@@ -34,13 +35,3 @@
 | body        | string    | not null          |
 | trail_id    | integer   | not null, indexed |
 | author_id   | integer   | not null, indexed |
-| comment     | string    | not null          |
-
-## Comments Table
-
-| Column Name | Data Type | Details           |
-|-------------|-----------|-------------------|
-| body        | string    | not null          |
-| trail_id    | integer   | not null, indexed |
-| author_id   | integer   | not null, indexed |
-| post_id     | integer   | not null, indexed |
