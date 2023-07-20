@@ -18,7 +18,7 @@ entities {
             location: 'New Britain',
             route_type: 'loop',
             description: 'Great trail for a view',
-            difficulty: 'medium' 
+            difficulty: 'medium',
         }
         2: {
             trail_id: 2,
@@ -43,7 +43,7 @@ entities {
             favorited: true
         }
     }
-    Reviews: {
+    reviews: {
         1: {
             body: 'The views are really scenic'
             trail_id: 1,
