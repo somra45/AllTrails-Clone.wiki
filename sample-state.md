@@ -49,5 +49,14 @@ entities {
             trail_id: 1,
             author_id: 2
         }
-    }
+    },
+    ui: {
+         loading: true/false,
+         modal: true/false
+    },
+    errors: {
+            login: ["Incorrect username/password combination"],
+            ReviewForm: ["Body cannot be blank"],
+    },
+    session: { currentUserId: 25 }
 }
