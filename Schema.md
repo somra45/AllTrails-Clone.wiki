@@ -1,4 +1,4 @@
-## `Members` 
+## `members` 
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
@@ -16,7 +16,7 @@
 + `has many favorited_trails`
 + `has many completed trails`
 
-## `Trails`
+## `trails`
 
 | Column Name    | Data Type | Details                   |
 |----------------|-----------|---------------------------|
@@ -39,7 +39,7 @@
 + `has many reviews`
 + `has many review_authors`
 
-## `Favorites`
+## `favorites`
 
 | Column Name | Data Type | Details           |
 |-------------|-----------|-------------------|
@@ -54,7 +54,7 @@
 + `belongs to member`
 + `belongs to trail`
 
-## `Reviews`
+## `reviews`
 
 | Column Name | Data Type | Details           |
 |-------------|-----------|-------------------|
