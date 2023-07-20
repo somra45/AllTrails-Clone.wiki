@@ -11,16 +11,20 @@ SmallTrails is a clone of AllTrails, a site that provides maps of hiking trails 
 3. **Trails and Users (07/23 - 07/26)**
 + users can view a list of trails on the home page
 + users can view the show page for a specific trail
-+ users can view their own profile page that shows their reviews, likes, photos
++ users can view their own profile page that shows their reviews, favorites, photos
 
 4. **Trail Map (07/26 - 07/29)**
 + Will print the trail route onto a map and give you a mapped snapshot of the trail path.
 
 5. **Reviews/Ratings (07/29 - 07/31)**
 + Allows the user to write a review on a trail and give it a rating of 1-5 stars if they are logged in
++ User can delete or edit a review if they are logged in and the author of the review
++ displays total rating based on average of reviews dynamically
 
 6. **Favorites/Completed Trails (07/31-08/02) **
 + Allows a user to favorite a trail, and record which trails he/she has completed.
++ adds the trail to favorited trails in the user profile
++ can un-favorite a trail
 
 7. ** Production README (08/02 - 08/03)
 
