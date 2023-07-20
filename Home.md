@@ -10,6 +10,5 @@ I have always loved spending time outdoors and exploring different hiking trails
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
+
 
