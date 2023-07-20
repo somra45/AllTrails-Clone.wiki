@@ -1,4 +1,4 @@
-## Members Table
+## `Members` 
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
@@ -8,7 +8,7 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 
-## Trails Table 
+## `Trails`
 
 | Column Name    | Data Type | Details                   |
 |----------------|-----------|---------------------------|
@@ -20,7 +20,7 @@
 | Description    | string    | not null                  |
 | Difficulty     | string    | not null, indexed         |
 
-## Favorites Table 
+## `Favorites`
 
 | Column Name | Data Type | Details           |
 |-------------|-----------|-------------------|
@@ -28,7 +28,7 @@
 | trail_id    | integer   | not null, indexed |
 | member_id     | integer   | not null, indexed |
 
-## Reviews Table
+## `Reviews`
 
 | Column Name | Data Type | Details           |
 |-------------|-----------|-------------------|
