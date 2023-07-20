@@ -4,22 +4,32 @@ SmallTrails is a clone of AllTrails, a site that provides maps of hiking trails 
 
 1. **Hosting on Heroku (07/20 - 07/21)**
 
-2. **User Authentication (07/21 - 07/23)**
+2. **New Member creation, login, and demo login (07/21 - 07/23)**
++ users can signup to become a member, log in, and log out
++ users can't write a review if they are not logged in
 
-3. **Trails (07/23 - 07/26)**
-+ Description of the trails.
-+ Photos of the trails.
+3. **Trails and Users (07/23 - 07/26)**
++ users can view a list of trails on the home page
++ users can view the show page for a specific trail
++ users can view their own profile page that shows their reviews, likes, photos
+
 4. **Trail Map (07/26 - 07/29)**
 + Will print the trail route onto a map and give you a mapped snapshot of the trail path.
+
 5. **Reviews/Ratings (07/29 - 07/31)**
-+ Allows the user to write a review on a trail and give it a rating of 1-5 stars.
++ Allows the user to write a review on a trail and give it a rating of 1-5 stars if they are logged in
+
 6. **Favorites/Completed Trails (07/31-08/02) **
 + Allows a user to favorite a trail, and record which trails he/she has completed.
+
 7. ** Production README (08/02 - 08/03)
+
 # Bonus
+
 **Search (08/01 - 08/03)** 
 + On the landing view, there will be a search feature to find trails near you.
 + Can browse by activity ie. running, biking, swimming, etc.
+
 **Weather widget**
 + Add a basic weather widget that fetches weather data and displays on show pages.
 
