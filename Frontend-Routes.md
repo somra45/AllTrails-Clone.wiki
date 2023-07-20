@@ -9,4 +9,4 @@
 * `/trails/:trailId` - trail show page
 * `/trails/` - all trails page
 * `/reviews/new` - create a new review form
-* `/reviews/reviewId/edit` - edit a review form
+* `/reviews/:reviewId/edit` - edit a review form
