@@ -16,8 +16,6 @@
 
 ### `Trails`
 * `'GET' /api/trails/:trailId` - show page of a specific trail
-* `'POST' /api/trails` - create a new trail
-* `'DELETE' /api/trails/:trailId` - deletes the trail
 * `'GET' /api/trails` - index page of all trails
 
 ### `Reviews`
