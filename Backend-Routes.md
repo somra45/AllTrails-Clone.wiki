@@ -25,9 +25,9 @@
 * `'DELETE' /api/reviews/:reviewId` - deletes the review
 
 ### `Favorites`
-* `'GET' /api/favorites` - gets the trails a member has added to favorites
-* `'POST' /api/favorites` - adds the trail to favorites for a member
-* `'DELETE' /api/favorites` - deletes the trails from favorites for a member
+* `'GET' /api/members/:memberId/favorites` - gets the trails a member has added to favorites
+* `'POST' /api/members/:memberId/favorites` - adds the trail to favorites for a member
+* `'DELETE' /api/members/:memberId/favorites` - deletes the trails from favorites for a member
 
 
 
