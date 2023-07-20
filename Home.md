@@ -8,8 +8,8 @@ I have always loved spending time outdoors and exploring different hiking trails
 
 + [MVP List](mvp-list)
 + [Schema](schema)
-+ [Backend Routes](routes)
-+ [Frontend Routes](routes)
++ [Backend Routes](Backend Routes)
++ [Frontend Routes](Frontend Routes)
 + [Sample State](sample-state)
 
 
