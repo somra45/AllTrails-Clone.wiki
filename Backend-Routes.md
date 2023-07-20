@@ -1,6 +1,6 @@
 ##  Backend Routes
 
-# `Members`
+### `Members`
 * `'GET' /api/members/:memberId` - show page of a specific member (profile page)
 * `'POST' /api/members` - create a new member
 * `'DELETE' /api/members/:memberId` - deletes the member profile
